@@ -1,0 +1,31 @@
+<section class="shop-section">
+
+    <div class="shop-header">
+        <h1>{{mayusculas nombreTienda}}</h1>
+        <p>{{mensajeBienvenida}}</p>
+    </div>
+
+    <div class="shop-grid">
+        {{#each productos}}
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="{{imagen}}" alt="{{nombre}}">
+            </div>
+
+            <div class="product-info">
+                <h3>{{nombre}}</h3>
+                <p class="price">Precio: ${{precio}}</p>
+
+                {{#if disponible}}
+                    <span class="stock disponible">En stock</span>
+                {{else}}
+                    <span class="stock agotado">Agotado</span>
+                {{/if}}
+            </div>
+
+        </div>
+        {{/each}}
+    </div>
+
+</section>
